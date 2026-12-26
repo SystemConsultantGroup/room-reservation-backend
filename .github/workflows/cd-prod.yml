@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   build-image:
-    uses: SystemConsultantGroup/kubernetes/.github/workflows/build-image.yaml@b831ad3f72967fea4ab0e5bc19fc0256cb0c9bc4
+    uses: SystemConsultantGroup/kubernetes/.github/workflows/build-image.yaml@0ace92d2a39900fed07c6302066dadd5fd0e33cb
     with:
       application: room-reservation
       workload: be
